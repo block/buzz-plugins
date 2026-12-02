@@ -40,6 +40,7 @@ window.vipFixture={viewer:viewer.pubkey,alice:alice.pubkey,bob:bob.pubkey,opened
   markRead:()=>owner.session.unread.markMessageRead('dm',vipDm.id),
   revoke:()=>incoming([roster(relay,'room',[bob.pubkey],30)]),
   switchCommunity:()=>{connection={...connection,origin:'https://other.test',scope:`https://other.test:${viewer.pubkey}`,generation:connection.generation+1};for(const fn of listeners)fn()},
+  legacyHost:()=>{connection={...connection,status:'ready',generation:connection.generation+1,session:{...owner.session,unread:{...owner.session.unread,inboxView:undefined}}};for(const fn of listeners)fn()},
   disconnect:()=>{connection={...connection,status:'disconnected'};for(const fn of listeners)fn()},
 };
 createRoot(document.getElementById('root')!).render(<StrictMode><Page/></StrictMode>);

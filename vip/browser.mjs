@@ -70,6 +70,9 @@ try{
  await page.evaluate(()=>window.vipFixture.disconnect());
  await expect(page.getByRole('status')).toContainText('Connect to a community');
  console.log('PASS remove, per-community isolation and disconnected-session withholding');
+ await page.evaluate(()=>window.vipFixture.legacyHost());
+ await expect(page.getByRole('status')).toContainText('Update Buzz to a version with selected Activity views');
+ console.log('PASS older hosts show an update message instead of filtering grouped bylines');
  assert.deepEqual(errors,[]);
  await context.close();console.log('Evidence:',evidence);
 }catch(e){console.error(errors);for(const page of browser.contexts().flatMap(c=>c.pages())){console.error((await page.locator('body').innerText()).slice(0,6000));await page.screenshot({path:join(evidence,'failure.png')});}throw e;}
