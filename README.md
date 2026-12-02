@@ -15,6 +15,7 @@ https://raw.githubusercontent.com/block/buzz-plugins/index/index.json
 | [`indexer/`](./indexer) | Crawls sources, checks they're public, audits access, builds `index.json`, and checks proposed sources |
 | [`.github/`](./.github) | The workflows that publish the index and check new sources, and the list-a-plugin issue form |
 | [`marketplace/`](./marketplace) | The Community Marketplace Buzz plugin that browses the index |
+| [`vip/`](./vip) | Opt-in personal VIP list and Activity view for DMs and mentions |
 | [`template/`](./template) | A starter plugin for authors |
 | [`PUBLISHING.md`](./PUBLISHING.md) | The checklist for getting a plugin listed, and the local check to run first |
 | [`SPEC.md`](./SPEC.md) | The contract: listing keys, publicity check, audit, `index.json`, publishing |
