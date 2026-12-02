@@ -1,6 +1,6 @@
 # Channel mentions
 
-A small desktop/web plugin: type `@channel`, then choose **@channel** under
+A small desktop plugin: type `@channel`, then choose **@channel** under
 **Notify people**. It replaces the shortcut with visible mention chips for the
 other people in that channel. Review the recipients, then send as usual.
 
