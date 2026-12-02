@@ -1,0 +1,20 @@
+tagline: Hear whether a reply came from an agent or a person
+description: |
+  Buzz picks alert sounds by kind of message: direct messages, mentions,
+  thread replies and Solo chat completions. Reply sounds adds a second choice
+  by sender, so an agent's reply and a person's reply sound different.
+
+  Pick each sound from Buzz's built-in sounds or a file of your own (mp3,
+  wav, m4a or aiff). Sounds play only for messages that would notify you,
+  stay quiet in muted channels and for agent-to-agent coordination, and skip
+  the conversation you're viewing unless you turn that on.
+
+  It reads incoming messages through internal relay-session calls, which can
+  change between Buzz versions.
+category: agents
+tags: [sounds, notifications, agents]
+setup:
+  - title: Turn off Buzz's own sound
+    detail: In Settings → Notifications, turn off Sound so you don't hear two sounds. Banners keep working.
+  - title: Pick your sounds
+    detail: In Settings → Plugins → Reply sounds, choose a sound for agent replies and one for human replies, or use Choose file… for your own.

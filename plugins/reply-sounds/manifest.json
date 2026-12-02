@@ -1,0 +1,6 @@
+{
+  "id": "reply-sounds",
+  "name": "Reply sounds",
+  "apiVersion": 1,
+  "description": "Play one sound when an agent replies and another when a person does."
+}
