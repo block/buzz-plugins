@@ -1,0 +1,6 @@
+{
+  "id": "buzz.channel-mentions",
+  "name": "Channel mentions",
+  "apiVersion": 1,
+  "description": "Pick @channel to mention the people in a channel, without agents."
+}
