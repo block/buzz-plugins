@@ -15,6 +15,7 @@ https://raw.githubusercontent.com/block/buzz-plugins/index/index.json
 | [`indexer/`](./indexer) | Crawls sources, checks they're public, audits access, builds `index.json`, and checks proposed sources |
 | [`.github/`](./.github) | The workflows that publish the index and check new sources, and the list-a-plugin issue form |
 | [`template/`](./template) | A starter plugin for authors |
+| [`channel-mentions/`](./channel-mentions) | An opt-in human-only `@channel` completion |
 | [`PUBLISHING.md`](./PUBLISHING.md) | The checklist for getting a plugin listed, and the local check to run first |
 | [`SPEC.md`](./SPEC.md) | The contract: listing keys, publicity check, audit, `index.json`, publishing |
 | [`VERIFICATION.md`](./VERIFICATION.md) | How a listing becomes Verified by Buzz, and how that is withdrawn |
