@@ -9,7 +9,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "test": "node --experimental-strip-types --test \"indexer/*.test.ts\"",
+    "test": "node --experimental-strip-types --test \"indexer/*.test.ts\" \"vip/*.test.js\"",
     "crawl": "node --experimental-strip-types indexer/crawl.ts --sources sources.txt --previous .data/index.json --out .data/index.json --report .data/crawl-report.json",
     "check-sources": "node --experimental-strip-types indexer/check-sources.ts",
     "check-plugin": "node --experimental-strip-types indexer/check-plugin.ts",
