@@ -1,0 +1,6 @@
+{
+  "id": "example.performance-preview",
+  "name": "Local performance preview",
+  "apiVersion": 1,
+  "description": "Collection starts OFF. Opt in on the plugin page to preview up to 50 sidebar channel-selection timings in memory on this device. Nothing is uploaded or saved."
+}
